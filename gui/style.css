@@ -1,0 +1,165 @@
+body{
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    //border-radius: 20px;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    -webkit-user-select: none;
+    -webkit-app-region: no-drag;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-weight: bold;
+    src: url("../fonts/Montserrat-Bold.ttf");
+}
+
+
+.header_btn{
+    -webkit-app-region: no-drag;
+    display: grid;
+    grid-template-columns: 34px 1px 34px;
+//border: 1px solid white;
+    /* min-height: 31px;
+     max-height: 31px;*/
+    height: 30px;
+    //width: 69px;
+ margin: 5px 5px 5px 0px;
+//border: 1px solid white;
+    //margin-right: 20px;
+    //justify-content: end;
+}
+
+.font_15{
+    /*font-size: 15px;*/
+    /*font-weight: bold;*/
+    font: bold 14px/1.2 Montserrat;
+    color: #2D3748;
+    margin: 5px 0 0 10px;
+}
+
+/*.start_condition{
+    -webkit-app-region: no-drag;
+    display: grid;
+    grid-template-columns: 30px 5px 30px 5px 30px;
+    height: 30px;
+    font: bold 14px/1.2 Montserrat;
+    color: #2D3748;
+}*/
+
+.start_condition {
+    -webkit-app-region: no-drag;
+    display: grid;
+    /* Задаем только 3 колонки для 3 кнопок */
+    grid-template-columns: 30px 30px 30px;
+    /* Жестко задаем промежуток строго 5 пикселей МЕЖДУ ними */
+    column-gap: 10px;
+    height: 30px;
+    font: bold 14px/1.2 Montserrat, sans-serif; /* Добавлен дефолтный шрифт */
+    color: #2D3748;
+    align-items: center; /* Центрируем текст по вертикали */
+    justify-items: center; /* Центрируем текст по горизонтали */
+}
+
+
+
+
+.btn_random_state{
+    height: 30px;
+    width: 30px;
+    border: 1px solid red;
+    color: #2D3748;
+
+}
+
+.btn_random_state:hover{
+    background-color: red;
+}
+
+
+.btn_create_state{
+    height: 30px;
+    width: 30px;
+    border: 1px solid green;
+    color: #2D3748;
+
+}
+
+.btn_create_state:hover{
+    background-color: green;
+}
+
+
+
+
+
+
+.main_panel{
+    -webkit-app-region: no-drag;
+    display: grid;
+    grid-template-columns: 317px 1fr;
+    //grid-template-rows: 1fr 1fr;
+    //min-height: 100vh;
+    max-height:calc(100vh);
+    min-height:calc(100vh);
+    color: white;
+}
+
+.btn_win_min_max{
+    //-webkit-app-region: no-drag;
+    background-image: url("img/min_win_edit.png");
+}
+
+.btn_win_close{
+    //-webkit-app-region: no-drag;
+    background-image: url("img/close_win_edit.png");
+}
+
+.btn_win_min_max:hover{
+   // -webkit-app-region: no-drag;
+    background-image: url("img/min_win_edit_hover.png");
+}
+
+.btn_win_close:hover{
+    //-webkit-app-region: no-drag;
+    background-image: url("img/close_win_edit_hover.png");
+}
+
+
+
+.left_panel {
+    background-color: #E0E1E2;
+   // border: 1px solid red;
+//border: 1px solid red;
+    -webkit-app-region: no-drag;
+    width: 317px;
+//min-width: 319px;
+//height: 736px;
+//min-height: 733px;
+// margin: 5px 1px 1px 1px;
+//border-radius: 15px;
+    //min-height: 100vh;
+    max-height:calc(100vh);
+    min-height:calc(100vh);
+}
+
+.screenshot_place{
+    margin: 0px 0px 0px 0px;
+    background-color: #FFFFFF;
+    max-width: calc(100vw);
+    max-height:calc(100vh); /* старое 132*/
+    min-width: calc(100vw);
+    min-height:calc(100vh);
+    border: 1px solid #E0E1E2;
+    overflow: auto;
+}
+
+#drawing {
+    //margin: 0;
+    border: 1px solid #E0E1E2;
+}
+
+
+
+

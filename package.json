@@ -1,0 +1,20 @@
+{
+  "name": "project_ev",
+  "version": "1.0.0",
+  "main": "launching/main.js",
+  "author": "Поздняков Алексей",
+  "scripts": {
+    "start": "chcp 65001 | electron ."
+  },
+  "keywords": [],
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@waiting/shared-core": "^23.21.0",
+    "bindings": "^1.5.0",
+    "electron": "^37.0.0",
+    "node-addon-api": "^8.4.0",
+    "electron-log": "^5.2.0",
+    "moment-timezone": "^0.6.2"
+  }
+}
